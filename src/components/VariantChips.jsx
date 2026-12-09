@@ -1,4 +1,4 @@
-import ProductArt from "./ProductArt.jsx";
+import { Swatch } from "./ProductImage.jsx";
 
 export default function VariantChips({ product, activeId, quantities, onSelect }) {
   return (
@@ -15,7 +15,7 @@ export default function VariantChips({ product, activeId, quantities, onSelect }
             className={`chip${active ? " chip--active" : ""}`}
             onClick={() => onSelect(v.id)}
           >
-            <ProductArt art={product.art} tint={v.tint} size={22} className="chip__swatch" />
+            <Swatch product={product} variant={v} />
             <span>{v.label}</span>
             {count > 0 && <span className="visually-hidden">, {count} in your system</span>}
           </button>

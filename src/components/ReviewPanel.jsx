@@ -1,8 +1,11 @@
-import ProductArt from "./ProductArt.jsx";
+import ProductImage, { assetUrl } from "./ProductImage.jsx";
 import QuantityStepper from "./QuantityStepper.jsx";
 import { formatMoney, getReviewLines, getTotals, monthlyFinancing } from "../lib/bundle.js";
 
-function Seal({ text }) {
+function Seal({ text, src }) {
+  if (src) {
+    return <img className="seal seal--img" src={assetUrl(src)} alt={text} width="72" height="72" />;
+  }
   return (
     <div className="seal" aria-label={text}>
       <svg viewBox="0 0 100 100" width="64" height="64" aria-hidden="true">
@@ -38,7 +41,7 @@ function ReviewLine({ line, dispatch }) {
 
   return (
     <li className={`line${isPlan ? " line--plan" : ""}`}>
-      <ProductArt art={product.art} tint={variant?.tint} size={34} className="line__img" />
+      <ProductImage product={product} variant={variant} size={38} className="line__img" />
       <div className="line__name">
         {isPlan ? (
           <span className="line__plan-name">
@@ -102,7 +105,7 @@ export default function ReviewPanel({ data, state, dispatch, onSave, savedNotice
       )}
 
       <div className="review__total">
-        <Seal text={data.review.guarantee} />
+        <Seal text={data.review.guarantee} src={data.review.guaranteeImage} />
         <div className="review__sum">
           {total > 0 && <span className="pill">as low as {formatMoney(monthly)}/mo</span>}
           <div className="review__amount">

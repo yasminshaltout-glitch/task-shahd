@@ -1,4 +1,4 @@
-import ProductArt from "./ProductArt.jsx";
+import ProductImage from "./ProductImage.jsx";
 import QuantityStepper from "./QuantityStepper.jsx";
 import VariantChips from "./VariantChips.jsx";
 import { formatMoney, getProductQty, getQty, variantKeyFor } from "../lib/bundle.js";
@@ -18,7 +18,7 @@ export default function ProductCard({ product, state, dispatch }) {
       {product.badge && <span className="badge">{product.badge}</span>}
 
       <div className="card__media">
-        <ProductArt art={product.art} tint={activeVariant?.tint} size={92} />
+        <ProductImage product={product} variant={activeVariant} size={96} alt={product.title} />
       </div>
 
       <div className="card__body">

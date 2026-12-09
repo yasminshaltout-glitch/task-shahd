@@ -397,7 +397,7 @@ button {
 
 .line {
   display: grid;
-  grid-template-columns: 34px 1fr auto auto;
+  grid-template-columns: 38px 1fr auto auto;
   align-items: center;
   gap: 10px;
   padding: 8px 0;
@@ -430,7 +430,7 @@ button {
 }
 
 .line:not(:has(.stepper)) {
-  grid-template-columns: 34px 1fr auto;
+  grid-template-columns: 38px 1fr auto;
 }
 
 .line__price {
@@ -539,4 +539,33 @@ button {
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
+}
+
+.product-img {
+  display: block;
+  object-fit: contain;
+}
+
+.card__media .product-img {
+  width: 96px;
+  height: 96px;
+}
+
+.chip__swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+}
+
+.line__img {
+  width: 38px;
+  height: 38px;
+  padding: 2px;
+}
+
+.seal--img {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  object-fit: contain;
 }

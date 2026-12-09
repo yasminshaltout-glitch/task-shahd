@@ -3,14 +3,30 @@
     "title": "Your security system",
     "description": "Review your personalized protection system designed to keep what matters most safe.",
     "financingRate": 0.10214,
-    "guarantee": "100% Wyze satisfaction guarantee"
+    "guarantee": "100% Wyze satisfaction guarantee",
+    "guaranteeImage": "images/products/guarantee-seal.png"
   },
   "reviewGroups": [
-    { "id": "cameras", "label": "Cameras" },
-    { "id": "sensors", "label": "Sensors" },
-    { "id": "accessories", "label": "Accessories" },
-    { "id": "plan", "label": "Plan" },
-    { "id": "extras", "label": null }
+    {
+      "id": "cameras",
+      "label": "Cameras"
+    },
+    {
+      "id": "sensors",
+      "label": "Sensors"
+    },
+    {
+      "id": "accessories",
+      "label": "Accessories"
+    },
+    {
+      "id": "plan",
+      "label": "Plan"
+    },
+    {
+      "id": "extras",
+      "label": null
+    }
   ],
   "steps": [
     {
@@ -55,10 +71,26 @@
       "compareAt": 35.98,
       "price": 27.98,
       "variants": [
-        { "id": "white", "label": "White", "tint": "#ffffff" },
-        { "id": "grey", "label": "Grey", "tint": "#9aa0a8" },
-        { "id": "black", "label": "Black", "tint": "#1d1d24" }
-      ]
+        {
+          "id": "white",
+          "label": "White",
+          "tint": "#ffffff",
+          "swatch": "images/products/swatch-cam-v4-white.png"
+        },
+        {
+          "id": "grey",
+          "label": "Grey",
+          "tint": "#9aa0a8",
+          "swatch": "images/products/swatch-cam-v4-grey.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "tint": "#1d1d24",
+          "swatch": "images/products/swatch-cam-v4-black.png"
+        }
+      ],
+      "image": "images/products/cam-v4-white.png"
     },
     {
       "id": "cam-pan-v3",
@@ -71,11 +103,27 @@
       "learnMoreUrl": "#",
       "compareAt": 39.98,
       "price": 34.98,
-      "quantityPricing": { "2": { "compareAt": 57.98, "price": 47.98 } },
+      "quantityPricing": {
+        "2": {
+          "compareAt": 57.98,
+          "price": 47.98
+        }
+      },
       "variants": [
-        { "id": "white", "label": "White", "tint": "#ffffff" },
-        { "id": "black", "label": "Black", "tint": "#1d1d24" }
-      ]
+        {
+          "id": "white",
+          "label": "White",
+          "tint": "#ffffff",
+          "swatch": "images/products/swatch-cam-pan-v3-white.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "tint": "#1d1d24",
+          "swatch": "images/products/swatch-cam-pan-v3-black.png"
+        }
+      ],
+      "image": "images/products/cam-pan-v3.png"
     },
     {
       "id": "cam-floodlight-v2",
@@ -89,9 +137,20 @@
       "compareAt": 89.98,
       "price": 69.98,
       "variants": [
-        { "id": "white", "label": "White", "tint": "#ffffff" },
-        { "id": "black", "label": "Black", "tint": "#1d1d24" }
-      ]
+        {
+          "id": "white",
+          "label": "White",
+          "tint": "#ffffff",
+          "image": "images/products/cam-floodlight-v2-white.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "tint": "#1d1d24",
+          "image": "images/products/cam-floodlight-v2-black.png"
+        }
+      ],
+      "image": "images/products/cam-floodlight-v2-white.png"
     },
     {
       "id": "duo-cam-doorbell",
@@ -101,7 +160,8 @@
       "description": "Two cameras. Two views. Double the porch protection.",
       "art": "doorbell",
       "learnMoreUrl": "#",
-      "price": 69.98
+      "price": 69.98,
+      "image": "images/products/duo-cam-doorbell.png"
     },
     {
       "id": "battery-cam-pro",
@@ -113,11 +173,21 @@
       "learnMoreUrl": "#",
       "price": 89.98,
       "variants": [
-        { "id": "white", "label": "White", "tint": "#ffffff" },
-        { "id": "black", "label": "Black", "tint": "#1d1d24" }
-      ]
+        {
+          "id": "white",
+          "label": "White",
+          "tint": "#ffffff",
+          "image": "images/products/battery-cam-pro-white.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "tint": "#1d1d24",
+          "image": "images/products/battery-cam-pro-black.png"
+        }
+      ],
+      "image": "images/products/battery-cam-pro-white.png"
     },
-
     {
       "id": "cam-unlimited",
       "step": "plan",
@@ -144,7 +214,6 @@
       "recurring": "mo",
       "maxQty": 1
     },
-
     {
       "id": "sense-motion",
       "step": "sensors",
@@ -153,7 +222,8 @@
       "description": "Detects movement and tells your cameras to start recording.",
       "art": "sensor",
       "learnMoreUrl": "#",
-      "price": 29.99
+      "price": 29.99,
+      "image": "images/products/sense-motion.png"
     },
     {
       "id": "sense-hub",
@@ -166,7 +236,8 @@
       "learnMoreUrl": "#",
       "compareAt": 29.92,
       "price": 0,
-      "minQty": 1
+      "minQty": 1,
+      "image": "images/products/sense-hub.png"
     },
     {
       "id": "sense-entry",
@@ -178,7 +249,6 @@
       "learnMoreUrl": "#",
       "price": 19.99
     },
-
     {
       "id": "microsd-256",
       "step": "protection",
@@ -187,7 +257,8 @@
       "description": "Continuous local recording, even when the Wi-Fi drops.",
       "art": "sd",
       "learnMoreUrl": "#",
-      "price": 20.98
+      "price": 20.98,
+      "image": "images/products/microsd-256.png"
     },
     {
       "id": "fast-shipping",
@@ -212,13 +283,27 @@
       "battery-cam-pro": "white"
     },
     "quantities": {
-      "cam-v4": { "white": 1 },
-      "cam-pan-v3": { "white": 2 },
-      "sense-motion": { "default": 2 },
-      "sense-hub": { "default": 1 },
-      "microsd-256": { "default": 2 },
-      "cam-unlimited": { "default": 1 },
-      "fast-shipping": { "default": 1 }
+      "cam-v4": {
+        "white": 1
+      },
+      "cam-pan-v3": {
+        "white": 2
+      },
+      "sense-motion": {
+        "default": 2
+      },
+      "sense-hub": {
+        "default": 1
+      },
+      "microsd-256": {
+        "default": 2
+      },
+      "cam-unlimited": {
+        "default": 1
+      },
+      "fast-shipping": {
+        "default": 1
+      }
     }
   }
 }
